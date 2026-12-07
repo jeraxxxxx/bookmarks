@@ -399,7 +399,7 @@ const AVATAR_COLORS = ['#FF8B9C','#FFA98B','#FFC46B','#8BC9A3','#7FBEE0','#A79BE
 
 const uid = () => Math.random().toString(36).slice(2, 9);
 
-/* 默认数据：6 个一级分类 · 13 个二级子分类 · 123 条网址 */
+/* 默认数据：6 个一级分类 · 13 个二级子分类 · 124 条网址 */
 const SEED = {
   categories: [
     { id:'c_common', emoji:'🌟', name:'常用网址', subs:[
@@ -562,7 +562,8 @@ const SEED = {
     { id:uid(), name:'Game Cheats Manager', url:'https://github.com/dyang886/Game-Cheats-Manager/tree/main', desc:'单机游戏修改器一键下载与管理工具，聚合 WeMod、FLiNG、风灵月影等来源的修改器库，自动匹配游戏进程、支持后台实时更新，Windows 客户端，GPL-3.0 开源。', emojis:'🎮 🛠️', tags:['游戏','修改器'], catId:'c_github', subId:null },
     { id:uid(), name:'KuroCat', url:'https://github.com/qianyiai/kurocat', desc:'轻量透明置顶的桌面打字小黑猫，敲键盘就跟着打字，含 6 款猫咪与鲸鱼娘皮肤，支持输密码防偷窥、OBS 透明源叠加、AI 捏猫，覆盖 Windows / macOS / Linux / Android，Tauri + Rust 开源。', emojis:'🐱 ⌨️', tags:['桌面宠物','开源'], catId:'c_github', subId:null },
     { id:uid(), name:'SimilarSites', url:'https://www.similarsites.com/', desc:'输入任意网址即可发现同类型相似网站，另有浏览器插件，浏览时一键找替代站点。', emojis:'🔍 🌐', tags:['相似网站','发现'], catId:'c_common', subId:'s_search' },
-    { id:uid(), name:'SkyArtery 导航', url:'https://skyartery.net/', desc:'个人整理的大型网址导航站，汇总影视、音乐、图书、游戏、软件下载、财经资讯等二十余类资源入口，一站逛遍全网。', emojis:'🧭 🌐', tags:['导航','合集'], catId:'c_common', subId:'s_search' }
+    { id:uid(), name:'SkyArtery 导航', url:'https://skyartery.net/', desc:'个人整理的大型网址导航站，汇总影视、音乐、图书、游戏、软件下载、财经资讯等二十余类资源入口，一站逛遍全网。', emojis:'🧭 🌐', tags:['导航','合集'], catId:'c_common', subId:'s_search' },
+    { id:uid(), name:'SeedHub 影视资源', url:'https://www.seedhub.cc/', desc:'主打 4K 与蓝光高清的影视资源站，覆盖电影、剧集、动漫，含国产与欧美日韩作品，可按上映时间、豆瓣评分与热度浏览，条目内提供磁力与网盘下载。', emojis:'🎬 🍿', tags:['影视','下载'], catId:'c_common', subId:'s_media' }
   ]
 };
 
