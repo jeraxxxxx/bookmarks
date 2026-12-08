@@ -399,7 +399,7 @@ const AVATAR_COLORS = ['#FF8B9C','#FFA98B','#FFC46B','#8BC9A3','#7FBEE0','#A79BE
 
 const uid = () => Math.random().toString(36).slice(2, 9);
 
-/* 默认数据：6 个一级分类 · 13 个二级子分类 · 125 条网址 */
+/* 默认数据：6 个一级分类 · 13 个二级子分类 · 126 条网址 */
 const SEED = {
   categories: [
     { id:'c_common', emoji:'🌟', name:'常用网址', subs:[
@@ -463,6 +463,7 @@ const SEED = {
     { id:uid(), name:'KZZ 漫画', url:'https://kzz.moe/', desc:'在线漫画阅读站，按题材、语言、篇幅、状态多维筛选，含繁体与日文作品。', emojis:'📖 🎨', tags:['漫画','在线'], catId:'c_learn', subId:'s_read' },
     { id:uid(), name:'Library Genesis', url:'https://libgen.is/', desc:'知名学术电子书与论文资源库，覆盖大量外文教材与专著。', emojis:'🌐 📚', tags:['学术','电子书'], catId:'c_learn', subId:'s_read' },
     { id:uid(), name:'Project Gutenberg 开发站', url:'https://dev.gutenberg.org/', desc:'古登堡计划的开发预览环境，抢先体验正在开发中的新版页面与功能，适合尝鲜与反馈问题；正式免费公版书库仍在 gutenberg.org。', emojis:'📖 🛠️', tags:['电子书','开发预览'], catId:'c_learn', subId:'s_read' },
+    { id:uid(), name:"Anna's Archive", url:'https://annas-archive.is/zh-cn', desc:'全球最大的影子图书馆聚合搜索引擎，汇总 Library Genesis、Z-Library、Sci-Hub 等馆藏，可检索数千万册图书与学术论文，提供中文界面与多种下载渠道。', emojis:'📚 🕵️', tags:['电子书','聚合搜索'], catId:'c_learn', subId:'s_read' },
     { id:uid(), name:'Animagraffs', url:'https://animagraffs.com/', desc:'用精致动画图解复杂事物的工作原理，涵盖机械、科技、人体等主题。', emojis:'🧠 🎨', tags:['科普','图解'], catId:'c_learn', subId:'s_read' },
     { id:uid(), name:'中国大学MOOC', url:'https://www.icourse163.org', desc:'高校名师慕课平台，课程系统且可获认证。', emojis:'🏫 📜', tags:['慕课','高校'], catId:'c_learn', subId:'s_course' },
     { id:uid(), name:'Coursera', url:'https://www.coursera.org', desc:'国际名校在线课程，含专项课程与学位项目。', emojis:'🌍 🎯', tags:['课程','国际'], catId:'c_learn', subId:'s_course' },
