@@ -399,7 +399,7 @@ const AVATAR_COLORS = ['#FF8B9C','#FFA98B','#FFC46B','#8BC9A3','#7FBEE0','#A79BE
 
 const uid = () => Math.random().toString(36).slice(2, 9);
 
-/* 默认数据：6 个一级分类 · 13 个二级子分类 · 126 条网址 */
+/* 默认数据：6 个一级分类 · 13 个二级子分类 · 127 条网址 */
 const SEED = {
   categories: [
     { id:'c_common', emoji:'🌟', name:'常用网址', subs:[
@@ -434,6 +434,7 @@ const SEED = {
     { id:uid(), name:'石墨文档', url:'https://shimo.im', desc:'在线文档与表格协作，多人实时同步编辑。', emojis:'📄 👥', tags:['文档','协作'], catId:'c_software', subId:'s_office' },
     { id:uid(), name:'幕布', url:'https://mubu.com', desc:'大纲笔记工具，一键生成思维导图。', emojis:'🧠 🌳', tags:['大纲','思维导图'], catId:'c_software', subId:'s_office' },
     { id:uid(), name:'LACKK 书签笔记', url:'https://b.lackk.com/', desc:'模块化书签导航与笔记页面，碎片化内容一站记录管理。', emojis:'🔗 🗒️', tags:['书签','笔记'], catId:'c_software', subId:'s_office' },
+    { id:uid(), name:'GenOffice', url:'https://genoffice.ai/', desc:'免费开源的 AI 办公套件，桌面端直接编辑 Word、Excel、PowerPoint 与 PDF，内置 AI 辅助写作与处理，支持 macOS、Windows 与 Linux，可免费下载使用。', emojis:'📊 🪄', tags:['AI 办公','开源'], catId:'c_software', subId:'s_office' },
     { id:uid(), name:'TinyPNG', url:'https://tinypng.com', desc:'在线图片压缩，几乎无损且体积极小。', emojis:'🖼️ 📉', tags:['图片','压缩'], catId:'c_software', subId:'s_util' },
     { id:uid(), name:'草料二维码', url:'https://cli.im', desc:'二维码生成与解码，支持图文、文件等多种形态。', emojis:'🔳 📱', tags:['二维码','生成'], catId:'c_software', subId:'s_util' },
     { id:uid(), name:'Convertio', url:'https://convertio.co/zh', desc:'万能在线格式转换，文档、图片、音视频全覆盖。', emojis:'🔄 📦', tags:['格式','转换'], catId:'c_software', subId:'s_util' },
